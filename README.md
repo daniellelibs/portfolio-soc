@@ -2,7 +2,7 @@
 
 Hands-on Security Operations Center (SOC) lab work by **Libiane Danielle**, focused on SIEM analysis, alert triage, log investigation, and clear incident documentation.
 
-**Certification:** CompTIA Security+ (passed December 2026, score 765)
+**Certification:** CompTIA Security+ (passed December 2026)
 **Background:** Law degree with GRC, privacy, and compliance experience
 **Target roles:** SOC Analyst L1 · Security Analyst Junior · GRC / Compliance Analyst
 

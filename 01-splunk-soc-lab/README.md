@@ -2,7 +2,7 @@
 
 SIEM analysis lab using **Splunk Enterprise**, built to practice the core search skills a SOC Analyst L1 uses every day: finding events, filtering noise, aggregating by host, correlating sources, and visualizing trends.
 
-**Author:** Libiane Danielle — CompTIA Security+ (December 2026, score 765)
+**Author:** Libiane Danielle — CompTIA Security+ (December 2026)
 
 ## Objective
 
